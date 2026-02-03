@@ -1,0 +1,8 @@
+📋 YouTube Comment Summary:
+The codevita contest is open to students from any stream of science or engineering. Students can apply for a role as a code editor. The competition will run for 90 days.
+
+📊 Sentiment Analysis:
+Neg: 0.044
+Neu: 0.845
+Pos: 0.11
+Compound: 0.9953
