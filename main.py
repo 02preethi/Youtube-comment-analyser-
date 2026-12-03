@@ -10,7 +10,7 @@ import os
 os.environ["HF_HUB_DISABLE_SYMLINKS_WARNING"] = "1"
 
 # 🔑 Paste your valid API key here
-API_KEY = "AIzaSyA66y5ZaszlrGjWelBxMhMkdysBUv6rKys"
+API_KEY = 
 youtube = build('youtube', 'v3', developerKey=API_KEY)
 
 # Initialize session state for history
