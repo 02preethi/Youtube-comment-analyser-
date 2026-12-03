@@ -3,7 +3,6 @@ from transformers import pipeline
 from vaderSentiment.vaderSentiment import SentimentIntensityAnalyzer 
 
 # 🔑 Paste your API key here
-API_KEY = "AIzaSyA66y5ZaszlrGjWelBxMhMkdysBUv6rKys"
 youtube = build('youtube', 'v3', developerKey=API_KEY)
 
 # Function to fetch comments
